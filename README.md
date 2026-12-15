@@ -17,8 +17,17 @@ Apri il file APK sul dispositivo. Se hai già ExitList, scegli **Aggiorna** senz
 3. Apri un look e tocca **Scatta/aggiungi codice**. Scegli **Scatta un codice** per la lettura immediata oppure **Scatta più codici** per fotografare un cartellino alla volta e inserire tutta la serie alla fine. Puoi anche selezionare più foto dalla galleria. Gli articoli della serie sono ordinati per categoria.
 4. Con **Foto look** scegli l’immagine del look. Al primo scatto consenti l’accesso alla fotocamera. La galleria funziona anche senza questo permesso.
 5. Tocca un articolo per vedere la foto e confrontare le letture. Se hai controllato il codice, usa **Codice verificato? Salva.** Per aggiungere un articolo a mano tocca **Aggiungi**, digita l’MPC e conferma con **Inserisci codice verificato**. Il codice apparirà in bianco con la nota di verifica manuale. Il catalogo resta invariato.
-6. Tocca il segnalibro di un articolo per salvarlo nella bolla. Apri la bolla in basso a destra in un altro look e scegli **Aggiungi al look**. Con **Rimuovi** lo togli solo dalla bolla. Per cambiare l’ordine di articoli e look, tieni premuto e trascina.
-7. Con **Esporta** salva la copia Excel da consegnare. I fogli INPUT_BOT e SETTINGS restano nella copia di lavoro. Puoi ricaricare il file esportato nel compilatore.
+6. Con **Esporta** salva la copia Excel da consegnare. I fogli INPUT_BOT e SETTINGS restano nella copia di lavoro. Puoi ricaricare il file esportato nel compilatore.
+
+## Bolla e selezione multipla
+
+Tocca il segnalibro accanto a un articolo per conservarlo nella bolla. Puoi trascinare la bolla o lanciarla con il dito. Rimane in sovraimpressione anche cambiando lista. Toccala per vedere descrizioni e codici. Il cestino accanto a un codice lo toglie solo dalla bolla.
+
+- **Dentro un look**, tocca un codice nella bolla per inserirlo subito.
+- **Nel Lookbook**, tocca un codice nella bolla, seleziona uno o più look e premi **Inserisci**. Puoi cercare altri look senza perdere la selezione. Gli articoli vengono ordinati per categoria.
+- **Seleziona** più articoli e usa **Copia** per incollarli insieme da **Incolla** in un altro look o in un’altra lista. La copia rimane negli appunti interni per la sessione. Con **Bolla** salvi invece i codici anche per le aperture successive.
+- Nel Lookbook usa **Seleziona** e **Copia** per duplicare i look in fondo alla lista, foto e articoli compresi. I look mantengono il loro ordine. Lascia almeno un look nella lista.
+- Con **Elimina** controlli e confermi gli elementi da rimuovere. Da **Strumenti** puoi annullare con **Indietro** e ripristinare con **Ripeti**. Per riordinare a mano, esci dalla selezione, tieni premuto e trascina.
 
 Il caricamento ripristina le tendine **CATEGORY** delle righe vuote e compilate. Il foglio Param contiene le categorie e il totale dei look. Se la colonna B è libera o contiene i contatori, mostra anche il numero di capi per categoria. Nelle liste nuove puoi visualizzare Param con il comando **Scopri** di Excel.
 
