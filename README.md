@@ -25,6 +25,14 @@ Carica i file con nomi diversi da **Catalogo**, in qualsiasi ordine. Il controll
 
 Per aggiornare le segnalazioni sulla lista aperta, premi **Controlla codici della lista**. Se i file sono già stati caricati, puoi ripetere il controllo direttamente.
 
+## Gestire le fonti e confermare i verdi
+
+In **Catalogo** trovi tutti i file in uso. Tocca il cestino accanto a una gestione o offerta e conferma per rimuoverla. L’originale e le liste restano sul dispositivo. Anche le aggiunte manuali legate a quella fonte vengono disattivate. Puoi annullare con **Indietro**.
+
+Dopo una modifica al catalogo ripeti **Controlla codici della lista**. Un MPC giallo da OCR passa al verde chiaro se ha una struttura valida e coincide esattamente con una variante dei file caricati. Toccalo per confrontare foto e letture.
+
+Usa **Conferma i verdi del look** nel look aperto oppure **Conferma i verdi della lista** in **Catalogo** o **Strumenti**. Solo i verdi diventano bianchi e risultano verificati manualmente. Le letture restano nelle note.
+
 ## Esportare le foto dei look
 
 Apri la lista e tocca **Esporta → Esporta foto in Galleria**. Ogni volta viene creato un nuovo album con il nome della lista, la data e l’ora. Il nome di ciascun file inizia con la posizione del look. Se la tua galleria ordina le foto per data, scegli l’ordine per nome per seguire la sequenza del Lookbook.
