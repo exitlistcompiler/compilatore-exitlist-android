@@ -17,7 +17,13 @@ Apri il file APK sul dispositivo. Se hai già ExitList, scegli **Aggiorna** senz
 3. Apri un look e tocca **Scatta/aggiungi codice**. Scegli **Scatta un codice** per la lettura immediata oppure **Scatta più codici** per fotografare un cartellino alla volta e inserire tutta la serie alla fine. Puoi anche selezionare più foto dalla galleria. Gli articoli della serie sono ordinati per categoria.
 4. Con **Foto look** scegli l’immagine del look. Al primo scatto consenti l’accesso alla fotocamera. La galleria funziona anche senza questo permesso.
 5. Tocca un articolo per vedere la foto e confrontare le letture. Se hai controllato il codice, usa **Codice verificato? Salva.** Per aggiungere un articolo a mano tocca **Aggiungi**, digita l’MPC e conferma con **Inserisci codice verificato**. Il codice apparirà in bianco con la nota di verifica manuale. Il catalogo resta invariato.
-6. Con **Esporta** salva la copia Excel da consegnare. I fogli INPUT_BOT e SETTINGS restano nella copia di lavoro. Puoi ricaricare il file esportato nel compilatore.
+6. Scegli **Esporta → Esporta Excel** per salvare la copia da consegnare. I fogli INPUT_BOT e SETTINGS restano nella copia di lavoro. Puoi ricaricare il file esportato nel compilatore.
+
+## Esportare le foto dei look
+
+Apri la lista e tocca **Esporta → Esporta foto in Galleria**. Ogni volta viene creato un nuovo album con il nome della lista, la data e l’ora. Il nome di ciascun file inizia con la posizione del look. Se la tua galleria ordina le foto per data, scegli l’ordine per nome per seguire la sequenza del Lookbook.
+
+L’app esclude i segnaposto **NEW LOOK** e le foto dei cartellini. Su Android 7–9 può chiedere il permesso di scrittura al momento dell’esportazione. L’esportazione funziona offline. Se il telefono esegue il backup della Galleria, anche questo album potrebbe essere sincronizzato.
 
 ## Bolla e selezione multipla
 
