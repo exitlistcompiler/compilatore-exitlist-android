@@ -19,6 +19,12 @@ Apri il file APK sul dispositivo. Se hai già ExitList, scegli **Aggiorna** senz
 5. Tocca un articolo per vedere la foto e confrontare le letture. Se hai controllato il codice, usa **Codice verificato? Salva.** Per aggiungere un articolo a mano tocca **Aggiungi**, digita l’MPC e conferma con **Inserisci codice verificato**. Il codice apparirà in bianco con la nota di verifica manuale. Il catalogo resta invariato.
 6. Scegli **Esporta → Esporta Excel** per salvare la copia da consegnare. I fogli INPUT_BOT e SETTINGS restano nella copia di lavoro. Puoi ricaricare il file esportato nel compilatore.
 
+## Aggiornare le foto e rinominare i look
+
+Nella galleria, sotto la ricerca, tocca **Aggiorna** per ricaricare le foto della lista aperta.
+
+Tocca **Rinomina tutti** e conferma per assegnare i nomi `LOOK_1`, `LOOK_2`, `LOOK_3` e così via nell’ordine attuale. Il comando sostituisce anche i nomi personalizzati e include i look vuoti e quelli esclusi dalla ricerca. Le foto e gli articoli rimangono al loro posto. Con **Indietro** puoi ripristinare tutti i titoli precedenti in un solo passaggio.
+
 ## Più consegne della stessa linea
 
 Carica i file con nomi diversi da **Catalogo**, in qualsiasi ordine. Il controllo cerca il codice completo, incluso il colore, in tutte le gestioni e offerte della stessa stagione e linea. I doppioni contano una volta sola nel totale. Per aggiornare una consegna, usa lo stesso nome del file precedente.
